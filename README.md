@@ -1,0 +1,1 @@
+# Two-stage-Operational-Amplfier-using-130nm-CMOS-technology
