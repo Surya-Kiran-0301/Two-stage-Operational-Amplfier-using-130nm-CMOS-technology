@@ -1,6 +1,6 @@
 # Two stage Operational Amplfier using 130nm CMOS technology
 
-A two stage operational amplifier is designed and simulated using [130nm CMOS techonology](sky130_ptm_style.lib) in LTspice. 
+A two stage operational amplifier is designed and simulated using 130nm CMOS techonology in LTspice. 
 The goal was to study analog IC design concepts including transistor biasing, open-loop gain, frequency response, unity-gain bandwidth, and phase margin.
 
 ## Specifications
@@ -18,7 +18,7 @@ The goal was to study analog IC design concepts including transistor biasing, op
 
 - Simulator: LTspice
 
-- Process design kit: SkyWater 130 nm PDK
+- Process design kit: [SkyWater 130 nm PDK](sky130_ptm_style.lib)
 
 ## Architecture
 
@@ -37,5 +37,16 @@ The op-amp consists of:
 - Output load
 
 <img width="1920" height="955" alt="schematic" src="https://github.com/user-attachments/assets/3aa1f442-b1b5-45fe-8fed-ec00d5dc2092" /> <br>
+
+## Simuation Results
+
+### AC analysis
+<img width="1920" height="922" alt="ac analysis" src="https://github.com/user-attachments/assets/c4138a73-284d-4f8f-858a-a4dd06c523c3" />
+
+
+### Transient Analysis
+<img width="1920" height="922" alt="transient analysis" src="https://github.com/user-attachments/assets/80ee4169-8e8b-45f6-a022-868715f6f575" />
+
+### 
 
 
