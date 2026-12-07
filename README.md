@@ -47,6 +47,8 @@ The op-amp consists of:
 ### Transient Analysis
 <img width="1920" height="922" alt="transient analysis" src="https://github.com/user-attachments/assets/80ee4169-8e8b-45f6-a022-868715f6f575" />
 
-### 
+### DC operating point
+<img width="1789" height="339" alt="dc operating point" src="https://github.com/user-attachments/assets/c0306d7d-c28c-437b-984b-3c82d8f2687e" />
+
 
 
