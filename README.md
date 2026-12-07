@@ -1,4 +1,4 @@
-# Two-stage-Operational-Amplfier-using-130nm-CMOS-technology
+# Two stage Operational Amplfier using 130nm CMOS technology
 
 A two stage operational amplifier is designed and simulated using 130nm CMOS techonology in LTspice. 
 
