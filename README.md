@@ -38,7 +38,7 @@ The op-amp consists of:
 
 <img width="1920" height="955" alt="schematic" src="https://github.com/user-attachments/assets/3aa1f442-b1b5-45fe-8fed-ec00d5dc2092" /> <br>
 
-## Simuation Results
+## Circuit Analysis
 
 ### AC analysis
 <img width="1920" height="922" alt="ac analysis" src="https://github.com/user-attachments/assets/c4138a73-284d-4f8f-858a-a4dd06c523c3" />
@@ -50,5 +50,16 @@ The op-amp consists of:
 ### DC operating point
 <img width="1789" height="339" alt="dc operating point" src="https://github.com/user-attachments/assets/c0306d7d-c28c-437b-984b-3c82d8f2687e" />
 
+## Simulation Results comparison
+| Simulated results |
+| ---|
+| Gain = 29dB |
+| UGB = 1MHz |
+| Slew rate = |
+| Phase margin = 80&deg;C |
+| Power dissipation = |
+
+
+## Future Improvements
 
 
