@@ -35,3 +35,7 @@ The op-amp consists of:
 - Compensation capacitor
 
 - Output load
+
+<img width="1920" height="955" alt="schematic" src="https://github.com/user-attachments/assets/3aa1f442-b1b5-45fe-8fed-ec00d5dc2092" /> <br>
+
+
