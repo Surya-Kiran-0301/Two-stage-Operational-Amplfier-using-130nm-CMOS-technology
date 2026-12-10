@@ -50,16 +50,30 @@ The op-amp consists of:
 ### DC operating point
 <img width="1789" height="339" alt="dc operating point" src="https://github.com/user-attachments/assets/c0306d7d-c28c-437b-984b-3c82d8f2687e" />
 
+### Slew Rate
+<img width="1920" height="925" alt="slew rate" src="https://github.com/user-attachments/assets/1ec20c93-751b-4ccc-a4ca-4e809d2bda48" />
+
+### Power dissipated
+
+P = V(VDD) * I(V1) <br>
+P = 2.5V * 0.346919mA <br>
+P = 0.8672975mW
+
 ## Simulation Results comparison
 | Simulated results |
 | ---|
 | Gain = 29dB |
 | UGB = 1MHz |
-| Slew rate = |
+| Slew rate = 1.04576 V/us|
 | Phase margin = 80&deg;C |
-| Power dissipation = |
+| Power dissipated = 0.8672975mW |
 
 
-## Future Improvements
+## Observations
+- The circuit demonstrates stable frequency behavior, with a phase margin well above the common 60° stability target.
+
+- Frequency compensation improved stability and controlled the high-frequency response.
+
+- Device dimensions, bias currents, and compensation capacitance can be tuned further to improve DC gain, bandwidth, and slew rate.
 
 
