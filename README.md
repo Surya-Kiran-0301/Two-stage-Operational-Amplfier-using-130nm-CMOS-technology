@@ -60,7 +60,7 @@ P = 2.5V * 0.346919mA <br>
 P = 0.8672975mW
 
 ## Simulation Results comparison
-| Simulated results |
+| Simulation results |
 | ---|
 | Gain = 29dB |
 | UGB = 1MHz |
@@ -76,4 +76,12 @@ P = 0.8672975mW
 
 - Device dimensions, bias currents, and compensation capacitance can be tuned further to improve DC gain, bandwidth, and slew rate.
 
+# Author
+
+Surya Kiran\
+GitHub: surya-kiran-0301
+
+# License
+
+This project is available for educational and learning purposes.
 
